@@ -129,7 +129,7 @@ st.markdown("""
 # =========================================================
 # KONFIGURASI MODEL
 # =========================================================
-MODEL_PATH = "model/klasifikasi_ikan_mobilenetv2.h5"
+MODEL_PATH = "model_final.keras""
 IMG_SIZE = (224, 224)
 CLASS_NAMES = ["Fresh", "Not Fresh"]
 
